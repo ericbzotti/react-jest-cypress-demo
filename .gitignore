@@ -1,0 +1,10 @@
+node_modules
+dist
+build
+coverage
+.DS_Store
+
+# Cypress cache / videos/screenshots (si activés)
+cypress/videos
+cypress/screenshots
+.cypress-cache
